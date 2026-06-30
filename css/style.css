@@ -1,0 +1,327 @@
+/*global style
+* , *::after , *::before{
+    box-sizing: border-box;
+}
+body{
+    box-sizing: border-box;
+}*/
+section{
+    padding-block: 50px;
+}
+header{
+    background-image:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.5)) , url(../imgs/bg.jpg);
+    min-height: 100vh;
+    background-position: center;
+    background-size: cover;
+
+}
+:root{
+    box-sizing: border-box;
+}
+header .text p::after{
+    content: '';
+    animation: header-animation 7s infinite;
+    margin-left: 5px;
+}
+.bg-body-tertiary {
+    --bs-bg-opacity: 0;
+}
+
+@keyframes header-animation {
+  0% {content: "|";}
+  3% {content: "L|";}
+  5% {content: "La|";}
+  7% {content: "Lar|";}
+  10% {content: "Larr|";}
+  13% {content: "Larry|";}
+  15% {content: "Larry D|";}
+  17% {content: "Larry Da|";}
+  20% {content: "Larry Dane|";}
+  24% {content: "Larry Danei|";}
+  25% {content: "Larry Daneil|";}
+  27% {content: "Larry Daneils|";}
+  30% {content: "Larry Daneils|";}
+  32% {content: "Larry Danei|";}
+  35% {content: "Larry Dan|";}
+  37% {content: "Larry D|";}
+  40% {content: "Larry|";}
+  42% {content: "Lar|";}
+  45% {content: "La|";}
+  47% {content: "L|";}
+  50% {content: "De|";}
+  52% {content: "Des|";}
+  55% {content: "Desi|";}
+  57% {content: "Desig|";}
+  60% {content: "Design|";}
+  62% {content: "Designe|";}
+  65% {content: "Designer|";}
+  67% {content: "Designer|";}
+  70% {content: "Designe|";}
+  72% {content: "Design|";}
+  75% {content: "Desig|";}
+  77% {content: "Desi|";}
+  80% {content: "Des|";}
+  82% {content: "De|";}
+  85% {content: "Dev|";}
+  87% {content: "Deve|";}
+  90% {content: "Devel|";}
+  92% {content: "Develo|";}
+  95% {content: "Develop|";}
+  97% {content: "Develope|";}
+  100% {content: "Developer|";}
+}
+
+/*About Section*/
+ul.icons li{
+    width: 30px;
+    height: 30px;
+    background-color: rgba(0,0,0,0.3);
+}
+.buttons .btn{
+    width: 175px;
+}
+.buttons .btn .btn-light:hover{
+   background-color: rgb(87, 84, 84);
+}
+.progress-bar{
+    background-color: black;
+}
+
+/*portfolio Section*/
+.portfolio ul.nav{
+    width: fit-content;
+    margin-inline: auto;
+}
+.portfolio-nav{
+    padding-top: 80px;
+}
+.portfolio-nav p{
+    padding: 20px;
+}
+.port-imgs{
+    width: 80%;
+    position: relative;
+    
+}
+
+.portfolio .photo-container{
+    background: url(../images/about.jpg) no-repeat center center/100% 100%;
+    background-repeat: no-repeat;    
+    position: relative;
+    color: #fff;
+    text-align: center;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 12px;
+    width: 100%;
+}
+.portfolio .photo-hov{
+    position: absolute;
+    border-radius: 12px;
+    transform: translateY(100%);
+    transition: transform  1s ;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+.portfolio .photo-container:hover,.portfolio .photo-container:hover ul p,.portfolio .photo-container:hover ul .u-port{
+    transform: translateY(0%);
+}
+.portfolio .photo-container:hover .photo-hov{
+    transform: translateY(0%);
+    border: solid 4px rgba(171, 171, 171, 0.3);
+}
+.portfolio .photo-hov ul{
+    position: relative;
+    top: 45%;
+    left: -5%;
+    padding-left: 10% ;
+}
+.portfolio .photo-hov ul p{
+    color: #000000;
+    font-weight: 600;
+    transform: translateY(-100%);
+    transition: transform  1.5s;
+}
+.portfolio .photo-hov ul .u-port{
+    transform: translateY(100%);
+    transition: transform  1.5s ease;
+    padding-left: 10%;
+}
+.portfolio .photo-hov ul .u-port li{
+    width: 28px;
+    height: 28px;
+    align-items: center;
+    border-radius: 50%;
+    background-color: #000000;
+    color: #ffffff;
+}
+.portfolio .photo-hov ul .u-port li:hover{
+    background-color: #ffffff;
+    color: #000000;
+}
+
+
+/* Services section*/
+.Services{
+    background-color: #f1f1f1;
+}
+.Services i{
+    font-size: 25px;
+    width: 75px;
+    height: 75px;
+    background-color: #e3e1e1;
+}
+.Services i:hover{
+    background-color: #000000;
+    color: white;
+}
+.Services .ser-imgs{
+    background-color: white;
+}
+/*Projects Section*/
+.item-container .item-imgs i{
+    font-size: 30px;
+}
+/*Team Section*/
+.Team .card-body{
+    background-color: #595959;
+    color: white;
+}
+.Team .card-body p{
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.Team .photo-container{
+    background: url(../images/about.jpg) no-repeat center center/100% 100%;
+    background-repeat: no-repeat;    
+    position: relative;
+    color: #fff;
+    text-align: center;
+    align-items: center;
+    overflow: hidden;
+    width: 100%;
+}
+.Team .photo-hov{
+    position: absolute;
+    opacity: 0;
+    transition: transform 1s;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+.Team .photo-container:hover .photo-hov{
+    opacity: 1;
+    transform: rotateY(360deg);
+}
+.Team .photo-hov ul{
+    position: relative;
+    top: 45%;
+    left: -5%;
+}
+.Team .photo-hov ul p{
+    color: #000000;
+    font-weight: 600;
+}
+.Team .photo-hov .u-port{
+    width: 70%;
+    margin-left: 20%;
+}
+.Team .photo-hov .u-port li{
+    width: 35px;
+    height: 35px;
+    font-size: 22px;
+    align-items: center;
+    border-radius: 50%;
+    background-color: #000000;
+    color: #ffffff;
+}
+.Team .photo-container img{
+    transition: transform 0.5s;
+}
+.Team .photo-container:hover img{
+    transform: scale(1.2);
+}
+.Team .photo-hov .u-port li:hover{
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* clients section*/
+.bg-section{
+    background-color: #f1f1f1;
+}
+.image{
+    width: 70%;
+}
+.clients-container{
+    width: 70%;
+    margin-inline: auto;
+}
+.clients-container img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.carousel-indicators [data-bs-target]{
+    width: 10px;
+    height: 10px;
+    margin: 5px;
+    border-radius: 50%;
+    background-color: rgb(157, 158, 158);
+}
+/* Contact section*/
+.con-first,.con-form{
+    width: 70%;
+}
+.contact i{
+    font-size: 25px;
+    width: 75px;
+    height: 75px;
+    background-color: #e3e1e1;
+}
+.contact i:hover{
+    background-color: #000000;
+    color: white;
+}
+/*Footer*/
+footer{
+    background-color: rgb(35, 35, 35);
+    padding-block: 30px;
+   
+}
+footer p{
+    color: #858585;
+    font-size: 14px;
+    text-align: center;
+    margin: 0;
+}
+/*
+.port-imgs img{
+    transition: transform 0.3s;
+}
+.port-imgs:hover .layer{
+    top: 0;
+    opacity: 0.7;
+}
+.port-imgs .layer{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    left: 0;
+    top: 100%;
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    color: #000;
+    transition: top 0.3s;
+}*/
